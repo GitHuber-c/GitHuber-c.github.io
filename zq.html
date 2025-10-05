@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中秋安康 · 月圆人团圆</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            background: linear-gradient(135deg, #ffd700, #ff9e00); 
+            min-height: 100vh; 
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            font-family: "Microsoft YaHei", sans-serif; 
+            padding: 20px;
+        }
+        .card { 
+            background: white; 
+            border-radius: 20px; 
+            padding: 40px 30px; 
+            max-width: 500px; 
+            width: 100%; 
+            text-align: center; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15); 
+        }
+        .moon { 
+            width: 120px; 
+            height: 120px; 
+            background: #ffd700; 
+            border-radius: 50%; 
+            margin: 0 auto 25px; 
+            box-shadow: 0 0 20px #ffec8b; 
+            position: relative;
+        }
+        .moon::after { 
+            content: ""; 
+            position: absolute; 
+            width: 20px; 
+            height: 20px; 
+            background: #f0e68c; 
+            border-radius: 50%; 
+            top: 30px; 
+            left: 40px; 
+        }
+        h1 { 
+            color: #e67e22; 
+            font-size: 28px; 
+            margin-bottom: 15px; 
+        }
+        p { 
+            color: #333; 
+            font-size: 18px; 
+            line-height: 1.6; 
+            margin-bottom: 25px; 
+        }
+        .blessing { 
+            font-style: italic; 
+            color: #666; 
+            margin: 20px 0; 
+            padding: 15px; 
+            background: #fff8e1; 
+            border-radius: 10px; 
+        }
+        .mooncake { 
+            font-size: 50px; 
+            margin: 15px 0; 
+        }
+        .footer { 
+            color: white; 
+            margin-top: 30px; 
+            font-size: 16px; 
+            text-shadow: 0 2px 4px rgba(0,0,0,0.2); 
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="moon"></div>
+        <h1>中秋佳节 · 愿您安康</h1>
+        <div class="mooncake">🥮</div>
+        <div class="blessing">
+         中秋佳节至，敬意寄明月；<br>
+ 愿这团圆时刻，陈老师能消解所有疲惫，<br>
+         收获满满幸福与温柔；<br>
+         愿月光所及，皆是美好
+        </div>
+        <p>值此中秋，敬颂秋绥。<br>愿陈老师与家人共赏一轮圆满月，同享一份温馨甜，岁岁安康常乐，事事顺遂如愿。<br>日子如中秋圆月般明朗，心情似桂花飘香般清甜。</p>
+    </div>
+    <div class="footer">祝陈老师阖家团圆和睦，工作顺遂舒心，中秋安康喜乐。 🌕</div>
+</body>
+</html>
